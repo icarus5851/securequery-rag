@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+groq
+langchain-community
+langchain-core
+langchain-text-splitters
+chromadb
+fastembed
+slowapi
+azure-identity
+azure-keyvault-secrets
+langchain-chroma
+pypdf
+pysqlite3-binary; sys_platform == 'linux'
